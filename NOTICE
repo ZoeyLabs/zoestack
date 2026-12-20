@@ -1,0 +1,12 @@
+ZoeStack
+Licensed under the Apache License, Version 2.0.
+
+This product includes field names, component names and data types from "v2-to-fhir"
+(https://github.com/HL7/v2-to-fhir) by Health Level Seven International and its
+contributors, licensed under the Apache License, Version 2.0, with changes, and code
+tables derived from HL7 Terminology (https://github.com/HL7/UTG), made available by
+Health Level Seven International under the CC0 designation.
+See packages/hl7-definitions/NOTICE.
+
+HL7 and FHIR are the registered trademarks of Health Level Seven International and
+their use does not constitute endorsement by HL7.

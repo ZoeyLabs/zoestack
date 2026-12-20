@@ -1,0 +1,19 @@
+zoestack-hl7-definitions
+Part of ZoeStack, licensed under the Apache License, Version 2.0.
+
+src/open-data.ts contains field names, component names and data types extracted from
+"v2-to-fhir" (https://github.com/HL7/v2-to-fhir) by Health Level Seven International
+and its contributors, licensed under the Apache License, Version 2.0. It was changed:
+only names and data types were extracted, and a few mistakes were corrected.
+
+src/open-tables.ts contains codes and their meanings from HL7 Terminology
+(https://github.com/HL7/UTG), copyright 1989+ Health Level Seven International, made
+available under the Creative Commons Zero (CC0) designation. It is a derivative work,
+not HL7 Terminology itself: only some tables and only the display text were extracted.
+
+src/own-data.ts and src/table-links.ts were written for ZoeStack and are not taken
+from the HL7 standard.
+
+HL7 and FHIR are the registered trademarks of Health Level Seven International and
+their use does not constitute endorsement by HL7. ZoeStack is not an HL7 publication
+and is not affiliated with HL7.
