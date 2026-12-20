@@ -1,4 +1,4 @@
-# ZoeStudio
+# ZoeStack
 
 Open-source, local-first desktop IDE for healthcare interoperability engineers (HL7 v2, FHIR, DICOM), built on Eclipse Theia. Think VS Code + Postman + Mirth + Wireshark + a simulated hospital.
 
@@ -16,9 +16,9 @@ Jesus is an implementation engineer (HL7, DICOM, Mirth Connect, PACS, networking
 
 ## Current status
 
-Milestone 1 (Foundation) is complete. The code is at https://github.com/ZoeyLabs/zoestudio.
+Milestone 1 (Foundation) is complete. The code is at https://github.com/ZoeyLabs/zoestack.
 
-- Done: stock Theia app runs in the browser and in Electron; repo restructured into `applications/` and `packages/`; ZoeStudio name, window title, About dialog, ZoeStudio Dark and Light themes, welcome screen and app icon; empty `packages/hl7` extension loaded by both apps.
+- Done: stock Theia app runs in the browser and in Electron; repo restructured into `applications/` and `packages/`; ZoeStack name, window title, About dialog, ZoeStack Dark and Light themes, welcome screen and app icon; empty `packages/hl7` extension loaded by both apps.
 - Next: Milestone 2, the HL7 Workbench (see Phase 2 in `docs/vision.md`).
 
 Update this section when a milestone step is finished.
@@ -35,7 +35,7 @@ Update this section when a milestone step is finished.
 ```
 applications/browser     dev convenience, faster reload
 applications/electron    the desktop app (the product)
-packages/zoestudio-core  branding, welcome screen, layout, theme
+packages/zoestack-core   branding, welcome screen, layout, theme
 packages/hl7             HL7 Workbench (empty skeleton, nothing in the UI yet)
 docs/                    vision and architecture notes
 ```

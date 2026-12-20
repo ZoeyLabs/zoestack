@@ -1,5 +1,5 @@
 {
-  "name": "zoestudio-core",
+  "name": "zoestack-core",
   "keywords": [
     "theia-extension"
   ],
@@ -29,10 +29,10 @@
   },
   "theiaExtensions": [
     {
-      "frontend": "lib/browser/zoestudio-core-frontend-module"
+      "frontend": "lib/browser/zoestack-core-frontend-module"
     },
     {
-      "electronMain": "lib/electron-main/zoestudio-electron-main-module"
+      "electronMain": "lib/electron-main/zoestack-electron-main-module"
     }
   ]
 }

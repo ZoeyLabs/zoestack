@@ -23,7 +23,7 @@ const PLANNED_MODULES = [
 @injectable()
 export class WelcomeWidget extends ReactWidget {
 
-    static readonly ID = 'zoestudio-welcome';
+    static readonly ID = 'zoestack-welcome';
     static readonly LABEL = 'Welcome';
 
     @inject(CommandRegistry)
@@ -45,7 +45,7 @@ export class WelcomeWidget extends ReactWidget {
         this.title.iconClass = codicon('home');
         this.title.closable = true;
         this.node.tabIndex = 0;
-        this.addClass('zoestudio-welcome');
+        this.addClass('zoestack-welcome');
         this.update();
     }
 
@@ -78,11 +78,11 @@ export class WelcomeWidget extends ReactWidget {
     }
 
     protected render(): React.ReactNode {
-        return <div className='zoestudio-welcome-content'>
+        return <div className='zoestack-welcome-content'>
             <header>
                 <img src={icon} alt='' />
                 <div>
-                    <h1>Welcome to ZoeStudio</h1>
+                    <h1>Welcome to ZoeStack</h1>
                     <p>Build, test and connect healthcare systems from one workspace.</p>
                 </div>
             </header>
@@ -93,7 +93,7 @@ export class WelcomeWidget extends ReactWidget {
     }
 
     protected renderActions(): React.ReactNode {
-        return <div className='zoestudio-welcome-actions'>
+        return <div className='zoestack-welcome-actions'>
             {START_ACTIONS.map(action => <button key={action.commandId} onClick={() => this.commands.executeCommand(action.commandId)}>
                 <span className={codicon(action.icon)} />
                 {action.label}
@@ -105,12 +105,12 @@ export class WelcomeWidget extends ReactWidget {
         return <section>
             <h2>Recent</h2>
             {this.recentWorkspaces.length === 0 && <p>No recent workspaces.</p>}
-            <ul className='zoestudio-welcome-recent'>
+            <ul className='zoestack-welcome-recent'>
                 {this.recentWorkspaces.map(uri => <li key={uri.toString()}>
                     <button title={this.labelProvider.getLongName(uri)} onClick={() => this.workspaceService.open(uri)}>
                         <span className={codicon('folder-opened')} />
-                        <span className='zoestudio-welcome-name'>{this.labelProvider.getName(uri)}</span>
-                        <span className='zoestudio-welcome-path'>{this.labelProvider.getLongName(uri.parent)}</span>
+                        <span className='zoestack-welcome-name'>{this.labelProvider.getName(uri)}</span>
+                        <span className='zoestack-welcome-path'>{this.labelProvider.getLongName(uri.parent)}</span>
                     </button>
                 </li>)}
             </ul>
@@ -120,11 +120,11 @@ export class WelcomeWidget extends ReactWidget {
     protected renderModules(): React.ReactNode {
         return <section>
             <h2>Modules</h2>
-            <ul className='zoestudio-welcome-modules'>
-                {PLANNED_MODULES.map(module => <li key={module.id} className={`zoestudio-module-${module.id}`}>
-                    <span className={`zoestudio-welcome-chip ${codicon(module.icon)}`} />
+            <ul className='zoestack-welcome-modules'>
+                {PLANNED_MODULES.map(module => <li key={module.id} className={`zoestack-module-${module.id}`}>
+                    <span className={`zoestack-welcome-chip ${codicon(module.icon)}`} />
                     <div>
-                        <h3>{module.name}<span className='zoestudio-welcome-badge'>Planned</span></h3>
+                        <h3>{module.name}<span className='zoestack-welcome-badge'>Planned</span></h3>
                         <p>{module.description}</p>
                     </div>
                 </li>)}

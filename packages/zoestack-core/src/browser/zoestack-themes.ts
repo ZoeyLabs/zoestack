@@ -2,8 +2,8 @@ import { injectable } from '@theia/core/shared/inversify';
 import { Theme } from '@theia/core/lib/common/theme';
 import { MonacoThemeRegistry } from '@theia/monaco/lib/browser/textmate/monaco-theme-registry';
 
-export const ZOESTUDIO_DARK: Theme = { id: 'zoestudio-dark', type: 'dark', label: 'ZoeStudio Dark', editorTheme: 'zoestudio-dark' };
-export const ZOESTUDIO_LIGHT: Theme = { id: 'zoestudio-light', type: 'light', label: 'ZoeStudio Light', editorTheme: 'zoestudio-light' };
+export const ZOESTACK_DARK: Theme = { id: 'zoestack-dark', type: 'dark', label: 'ZoeStack Dark', editorTheme: 'zoestack-dark' };
+export const ZOESTACK_LIGHT: Theme = { id: 'zoestack-light', type: 'light', label: 'ZoeStack Light', editorTheme: 'zoestack-light' };
 
 /** Brand colors, plus the in-between shades derived from them. */
 interface Palette {
@@ -215,14 +215,14 @@ const toThemeColors = (p: Palette): Record<string, string> => ({
     'statusBarItem.prominentForeground': p.text
 });
 
-/** Registers the ZoeStudio themes alongside the built-in ones, which supply the syntax highlighting. */
+/** Registers the ZoeStack themes alongside the built-in ones, which supply the syntax highlighting. */
 @injectable()
-export class ZoeStudioThemeRegistry extends MonacoThemeRegistry {
+export class ZoeStackThemeRegistry extends MonacoThemeRegistry {
 
     override initializeDefaultThemes(): void {
         super.initializeDefaultThemes();
-        this.registerBrandTheme(ZOESTUDIO_DARK.id, 'dark-theia', 'vs-dark', DARK);
-        this.registerBrandTheme(ZOESTUDIO_LIGHT.id, 'light-theia', 'vs', LIGHT);
+        this.registerBrandTheme(ZOESTACK_DARK.id, 'dark-theia', 'vs-dark', DARK);
+        this.registerBrandTheme(ZOESTACK_LIGHT.id, 'light-theia', 'vs', LIGHT);
     }
 
     protected registerBrandTheme(id: string, parentId: string, base: 'vs' | 'vs-dark', palette: Palette): void {

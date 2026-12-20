@@ -1,6 +1,6 @@
-<img src="applications/electron/resources/icon.png" alt="ZoeStudio icon" width="96">
+<img src="applications/electron/resources/icon.png" alt="ZoeStack icon" width="96">
 
-# ZoeStudio
+# ZoeStack
 
 An open-source, local-first desktop IDE for healthcare interoperability engineers working with HL7 v2, FHIR and DICOM. Built on [Eclipse Theia](https://theia-ide.org/).
 
@@ -23,8 +23,8 @@ The full plan is in [docs/vision.md](docs/vision.md).
 There are no installers yet. You need [Node.js](https://nodejs.org/) 24 and the [Theia build prerequisites](https://github.com/eclipse-theia/theia/blob/master/doc/Developing.md#prerequisites). So far it has only been tested on macOS with Apple Silicon.
 
 ```bash
-git clone https://github.com/ZoeyLabs/zoestudio.git
-cd zoestudio
+git clone https://github.com/ZoeyLabs/zoestack.git
+cd zoestack
 npm install
 npm run build:electron
 npm run start:electron
@@ -45,7 +45,7 @@ Both apps share native modules, so rebuild when you switch between them.
 |---|---|
 | `applications/electron` | The desktop app |
 | `applications/browser` | Browser version for development |
-| `packages/zoestudio-core` | Branding, themes and welcome screen |
+| `packages/zoestack-core` | Branding, themes and welcome screen |
 | `packages/hl7` | HL7 Workbench (empty for now) |
 | `docs` | Vision and architecture notes |
 
@@ -55,4 +55,4 @@ Use synthetic healthcare data only. Never put real patient data, credentials or 
 
 ## License
 
-ZoeStudio's own code is licensed under [Apache 2.0](LICENSE). Eclipse Theia and other dependencies keep their own licenses.
+ZoeStack's own code is licensed under [Apache 2.0](LICENSE). Eclipse Theia and other dependencies keep their own licenses.

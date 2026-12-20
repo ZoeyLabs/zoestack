@@ -1,4 +1,4 @@
-# zoestudio-hl7
+# zoestack-hl7
 
 The Theia extension for the HL7 Workbench: editing, inspecting, validating and sending HL7 v2 messages.
 

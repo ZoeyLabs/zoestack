@@ -1,4 +1,4 @@
-# Project: ZoeStudio
+# Project: ZoeStack
 
 ## Project Vision
 
@@ -82,10 +82,10 @@ The following represents the intended visual structure, not a rigid implementati
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│  ◈ ZoeStudio                           Search  Settings │
+│  ◈ ZoeStack                            Search  Settings │
 ├─────┬────────────────┬───────────────────────────────────────┤
 │     │ WORKSPACE      │                                       │
-│  ⌂  │                │  Welcome to ZoeStudio            │
+│  ⌂  │                │  Welcome to ZoeStack             │
 │  ▣  │ Connections    │                                       │
 │  ⇄  │ HL7 Messages   │  Build, test and connect healthcare   │
 │  ◇  │ FHIR Resources │  systems from one workspace.           │
@@ -277,7 +277,7 @@ For the initial HL7 module, research suitable TypeScript or Node.js HL7 parsing 
 The application should eventually consist of several architectural layers:
 
 ```text
-ZoeStudio
+ZoeStack
     │
     ├── Eclipse Theia Application
     │     ├── Custom UI

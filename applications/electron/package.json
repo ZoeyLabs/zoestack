@@ -1,7 +1,7 @@
 {
   "private": true,
   "name": "electron-app",
-  "productName": "ZoeStudio",
+  "productName": "ZoeStack",
   "version": "0.0.0",
   "license": "Apache-2.0",
   "main": "lib/backend/electron-main.js",
@@ -18,8 +18,8 @@
     "@theia/process": "1.77.1",
     "@theia/terminal": "1.77.1",
     "@theia/workspace": "1.77.1",
-    "zoestudio-core": "0.0.0",
-    "zoestudio-hl7": "0.0.0"
+    "zoestack-core": "0.0.0",
+    "zoestack-hl7": "0.0.0"
   },
   "devDependencies": {
     "@theia/cli": "1.77.1",
@@ -35,8 +35,8 @@
     "target": "electron",
     "frontend": {
       "config": {
-        "applicationName": "ZoeStudio",
-        "defaultTheme": "zoestudio-dark",
+        "applicationName": "ZoeStack",
+        "defaultTheme": "zoestack-dark",
         "preferences": {
           "window.title": "${dirty} ${activeEditorShort}${separator}${rootName}${separator}${appName}"
         },
@@ -50,7 +50,7 @@
     },
     "backend": {
       "config": {
-        "configurationFolder": ".zoestudio"
+        "configurationFolder": ".zoestack"
       }
     }
   }

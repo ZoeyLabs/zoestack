@@ -5,7 +5,7 @@ import { WorkspaceService } from '@theia/workspace/lib/browser';
 import { WelcomeWidget } from './welcome-widget.js';
 
 export const OPEN_WELCOME_COMMAND: Command = {
-    id: 'zoestudio.welcome.open',
+    id: 'zoestack.welcome.open',
     category: 'Help',
     label: 'Welcome'
 };

@@ -4,7 +4,7 @@ import { AboutDialog } from '@theia/core/lib/browser/about-dialog';
 import { FrontendApplicationConfigProvider } from '@theia/core/lib/browser/frontend-application-config-provider';
 
 @injectable()
-export class ZoeStudioAboutDialog extends AboutDialog {
+export class ZoeStackAboutDialog extends AboutDialog {
 
     protected override renderHeader(): React.ReactNode {
         const theiaVersion = this.extensionsInfos.find(extension => extension.name === '@theia/core')?.version;
