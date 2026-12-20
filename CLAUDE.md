@@ -16,11 +16,10 @@ Jesus is an implementation engineer (HL7, DICOM, Mirth Connect, PACS, networking
 
 ## Current status
 
-Milestone 1 (Foundation) is in progress.
+Milestone 1 (Foundation) is complete. The code is at https://github.com/ZoeyLabs/zoestudio.
 
 - Done: stock Theia app runs in the browser and in Electron; repo restructured into `applications/` and `packages/`; ZoeStudio name, window title, About dialog, ZoeStudio Dark and Light themes, welcome screen and app icon; empty `packages/hl7` extension loaded by both apps.
-- Next: push the code to GitHub.
-- Done when: a desktop app named ZoeStudio launches with our name, theme and welcome screen, and the code is on GitHub.
+- Next: Milestone 2, the HL7 Workbench (see Phase 2 in `docs/vision.md`).
 
 Update this section when a milestone step is finished.
 
