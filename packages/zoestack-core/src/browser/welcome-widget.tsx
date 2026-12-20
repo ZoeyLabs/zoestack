@@ -13,11 +13,15 @@ const START_ACTIONS = [
     { label: 'Open Workspace', icon: 'root-folder-opened', commandId: WorkspaceCommands.OPEN_WORKSPACE.id }
 ];
 
-const PLANNED_MODULES = [
-    { id: 'hl7', name: 'HL7 Workbench', icon: 'mail', description: 'Edit, inspect, validate and send HL7 v2 messages.' },
-    { id: 'fhir', name: 'FHIR Explorer', icon: 'flame', description: 'Browse and query FHIR servers and resources.' },
-    { id: 'simulation', name: 'Simulation Lab', icon: 'beaker', description: 'Simulate endpoints, patients and clinical orders.' },
-    { id: 'gateway', name: 'Gateway Manager', icon: 'git-compare', description: 'Configure and monitor message routing.' }
+/** A module with a command can be opened from here. The command comes from the module's own package. */
+const MODULES: { id: string, name: string, icon: string, status: string, description: string, commandId?: string }[] = [
+    {
+        id: 'hl7', name: 'HL7 Workbench', icon: 'mail', status: 'In progress', commandId: 'zoestack.hl7.open',
+        description: 'Edit and inspect HL7 v2 messages. Validation and sending come later.'
+    },
+    { id: 'fhir', name: 'FHIR Explorer', icon: 'flame', status: 'Planned', description: 'Browse and query FHIR servers and resources.' },
+    { id: 'simulation', name: 'Simulation Lab', icon: 'beaker', status: 'Planned', description: 'Simulate endpoints, patients and clinical orders.' },
+    { id: 'gateway', name: 'Gateway Manager', icon: 'git-compare', status: 'Planned', description: 'Configure and monitor message routing.' }
 ];
 
 @injectable()
@@ -121,14 +125,22 @@ export class WelcomeWidget extends ReactWidget {
         return <section>
             <h2>Modules</h2>
             <ul className='zoestack-welcome-modules'>
-                {PLANNED_MODULES.map(module => <li key={module.id} className={`zoestack-module-${module.id}`}>
-                    <span className={`zoestack-welcome-chip ${codicon(module.icon)}`} />
-                    <div>
-                        <h3>{module.name}<span className='zoestack-welcome-badge'>Planned</span></h3>
-                        <p>{module.description}</p>
-                    </div>
+                {MODULES.map(module => <li key={module.id} className={`zoestack-module-${module.id}`}>
+                    {module.commandId && this.commands.getCommand(module.commandId)
+                        ? <button onClick={() => this.commands.executeCommand(module.commandId!)}>{this.renderModule(module)}</button>
+                        : <div className='zoestack-welcome-module'>{this.renderModule(module)}</div>}
                 </li>)}
             </ul>
         </section>;
+    }
+
+    protected renderModule({ name, icon: moduleIcon, status, description }: typeof MODULES[number]): React.ReactNode {
+        return <>
+            <span className={`zoestack-welcome-chip ${codicon(moduleIcon)}`} />
+            <div>
+                <h3>{name}<span className='zoestack-welcome-badge'>{status}</span></h3>
+                <p>{description}</p>
+            </div>
+        </>;
     }
 }

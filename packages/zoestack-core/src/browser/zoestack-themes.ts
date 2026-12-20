@@ -23,6 +23,17 @@ interface Palette {
     selection: string;
     inactiveSelection: string;
     shadow: string;
+    hl7: Hl7Colors;
+}
+
+/** Colors of HL7 messages in the editor. Values use the normal text color. */
+interface Hl7Colors {
+    segment: string;
+    field: string;
+    component: string;
+    repetition: string;
+    subcomponent: string;
+    escape: string;
 }
 
 const DARK: Palette = {
@@ -39,7 +50,15 @@ const DARK: Palette = {
     accentHover: '#524AE6',
     selection: '#635BFF59',
     inactiveSelection: '#635BFF33',
-    shadow: '#00000080'
+    shadow: '#00000080',
+    hl7: {
+        segment: '#00E5F5',
+        field: '#7F87BA',
+        component: '#B9A2FF',
+        repetition: '#FF9E6B',
+        subcomponent: '#5FD3A8',
+        escape: '#FFD166'
+    }
 };
 
 const LIGHT: Palette = {
@@ -56,7 +75,15 @@ const LIGHT: Palette = {
     accentHover: '#524AE6',
     selection: '#635BFF33',
     inactiveSelection: '#635BFF1F',
-    shadow: '#090B2426'
+    shadow: '#090B2426',
+    hl7: {
+        segment: '#3D35D6',
+        field: '#676E98',
+        component: '#8A2FC0',
+        repetition: '#B4470B',
+        subcomponent: '#0B7A5A',
+        escape: '#8A6100'
+    }
 };
 
 const WHITE = '#FFFFFF';
@@ -212,10 +239,23 @@ const toThemeColors = (p: Palette): Record<string, string> => ({
     'statusBarItem.hoverBackground': p.hover,
     'statusBarItem.hoverForeground': p.text,
     'statusBarItem.prominentBackground': p.hover,
-    'statusBarItem.prominentForeground': p.text
+    'statusBarItem.prominentForeground': p.text,
+
+    'hl7.segmentForeground': p.hl7.segment
 });
 
-/** Registers the ZoeStack themes alongside the built-in ones, which supply the syntax highlighting. */
+/** Syntax colors for the scope names that packages/hl7 gives to HL7 text. */
+const toTokenColors = ({ hl7 }: Palette): { scope: string, settings: { foreground: string, fontStyle?: string } }[] => [
+    { scope: 'entity.name.tag.hl7', settings: { foreground: hl7.segment, fontStyle: 'bold' } },
+    { scope: 'punctuation.separator.field.hl7', settings: { foreground: hl7.field } },
+    { scope: 'punctuation.separator.encoding.hl7', settings: { foreground: hl7.field } },
+    { scope: 'keyword.operator.component.hl7', settings: { foreground: hl7.component } },
+    { scope: 'keyword.operator.repetition.hl7', settings: { foreground: hl7.repetition } },
+    { scope: 'keyword.operator.subcomponent.hl7', settings: { foreground: hl7.subcomponent } },
+    { scope: 'constant.character.escape.hl7', settings: { foreground: hl7.escape } }
+];
+
+/** Registers the ZoeStack themes alongside the built-in ones, which supply the syntax highlighting of other languages. */
 @injectable()
 export class ZoeStackThemeRegistry extends MonacoThemeRegistry {
 
@@ -228,7 +268,7 @@ export class ZoeStackThemeRegistry extends MonacoThemeRegistry {
     protected registerBrandTheme(id: string, parentId: string, base: 'vs' | 'vs-dark', palette: Palette): void {
         const parent = this.getThemeData(parentId);
         this.register({
-            tokenColors: parent?.settings,
+            tokenColors: [...parent?.settings ?? [], ...toTokenColors(palette)],
             colors: { ...parent?.colors, ...toThemeColors(palette) }
         }, undefined, id, base);
     }

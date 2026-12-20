@@ -1,0 +1,170 @@
+/* Panes around the text of an editor tab */
+.zoestack-editor-with-panes {
+    position: relative;
+}
+
+/* Theia adds the editor's element straight to the tab, so it is laid over the place reserved for it. */
+.zoestack-editor-with-panes > :is(.monaco-editor, .monaco-diff-editor) {
+    position: absolute;
+    top: var(--zoestack-text-top, 0);
+    left: 0;
+    z-index: 1;
+    /* The diff editor would otherwise take the full width, and the clicks meant for the side pane. */
+    width: var(--zoestack-text-width);
+}
+
+.zoestack-text-area {
+    min-width: 200px;
+    min-height: 60px;
+}
+
+.zoestack-side-pane {
+    min-width: 240px;
+    border-left: 1px solid var(--theia-editorGroup-border);
+}
+
+.zoestack-editor-with-panes .lm-SplitPanel-handle:is(:hover, :active) {
+    background-color: var(--theia-sash-hoverBorder);
+    transition: background-color 0.1s 0.2s;
+}
+
+/* Side bar lists */
+.zoestack-nav {
+    margin: 0;
+    padding: 2px 0 6px;
+    list-style: none;
+}
+
+.zoestack-nav-item,
+.zoestack-nav-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+    width: 100%;
+    height: 26px;
+    padding: 0 12px 0 20px;
+    border: none;
+    background: none;
+    color: var(--theia-sideBar-foreground);
+    font: inherit;
+    text-align: left;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.zoestack-nav-header {
+    gap: 4px;
+    padding-left: 4px;
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestack-nav-item:hover,
+.zoestack-nav-header:hover {
+    background-color: var(--theia-list-hoverBackground);
+}
+
+.zoestack-nav-item.active {
+    background-color: var(--theia-list-inactiveSelectionBackground);
+    color: var(--theia-list-inactiveSelectionForeground);
+}
+
+:is(.zoestack-nav-item, .zoestack-nav-header):focus-visible {
+    outline: 1px solid var(--theia-focusBorder);
+    outline-offset: -1px;
+}
+
+.zoestack-nav-item .codicon,
+.zoestack-nav-item.planned,
+.zoestack-nav-detail {
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestack-nav-item.active .codicon {
+    color: var(--theia-activityBar-foreground);
+}
+
+.zoestack-nav-label {
+    flex: 0 1 auto;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.zoestack-nav-detail {
+    flex: 1 4 0;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: var(--theia-ui-font-size0);
+}
+
+.zoestack-nav-note {
+    margin: 0;
+    padding: 2px 16px 10px 24px;
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestack-nav-note button {
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--theia-textLink-foreground);
+    font: inherit;
+    cursor: pointer;
+}
+
+.zoestack-nav-note button:hover {
+    text-decoration: underline;
+}
+
+/* Things that aren't built yet */
+.zoestack-planned-badge {
+    flex: none;
+    margin-left: auto;
+    padding: 1px 7px;
+    border: 1px solid var(--theia-editorWidget-border);
+    border-radius: 9px;
+    color: var(--theia-descriptionForeground);
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 14px;
+}
+
+.zoestack-planned.lm-Widget:focus {
+    outline: none;
+}
+
+.zoestack-planned-content {
+    max-width: 460px;
+    margin: 0 auto;
+    padding: 24px;
+    text-align: center;
+}
+
+#theia-main-content-panel .zoestack-planned-content {
+    padding-top: 15vh;
+}
+
+.zoestack-planned-content > .codicon {
+    color: var(--theia-descriptionForeground);
+    font-size: 28px;
+}
+
+.zoestack-planned-content h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 8px 0 4px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.zoestack-planned-content h2 .zoestack-planned-badge {
+    margin-left: 0;
+}
+
+.zoestack-planned-content p {
+    margin: 0;
+    color: var(--theia-descriptionForeground);
+}

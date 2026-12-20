@@ -160,13 +160,24 @@ body:is(.theia-dark, .theia-light) .zoestack-welcome::before {
     gap: 12px;
 }
 
-.zoestack-welcome-modules li {
+.zoestack-welcome-module,
+.zoestack-welcome-modules button {
     display: flex;
+    align-items: flex-start;
     gap: 14px;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
     padding: 16px;
     border: 1px solid var(--theia-editorWidget-border);
     border-radius: 12px;
     background: var(--theia-editorWidget-background);
+    text-align: left;
+}
+
+.zoestack-welcome-modules button:hover {
+    border-color: var(--theia-focusBorder);
+    background: var(--theia-list-hoverBackground);
 }
 
 .zoestack-module-hl7 { --zoestack-module-color: #00E5F5; }
