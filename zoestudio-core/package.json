@@ -9,7 +9,7 @@
     "src"
   ],
   "dependencies": {
-    "@theia/core": "1.78.0"
+    "@theia/core": "1.77.1"
   },
   "devDependencies": {
     "rimraf": "^5.0.0",
