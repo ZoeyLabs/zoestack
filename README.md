@@ -1,80 +1,58 @@
-# zoestudio-core
-The example of how to build the Theia-based applications with the zoestudio-core.
+<img src="applications/electron/resources/icon.png" alt="ZoeStudio icon" width="96">
 
-## Getting started
+# ZoeStudio
 
-Please install all necessary [prerequisites](https://github.com/eclipse-theia/theia/blob/master/doc/Developing.md#prerequisites).
+An open-source, local-first desktop IDE for healthcare interoperability engineers working with HL7 v2, FHIR and DICOM. Built on [Eclipse Theia](https://theia-ide.org/).
 
-## Running the browser example
+## Status
 
-    npm run build:browser
-    npm run start:browser
+Early development. The app runs, but **no healthcare features exist yet**.
 
-*or:*
+| Module | Status |
+|---|---|
+| App shell: themes, welcome screen, editor, terminal | Working |
+| HL7 Workbench | Planned, next |
+| FHIR Explorer | Planned |
+| Simulation Lab | Planned |
+| Gateway Manager | Planned |
 
-    npm run build:browser
-    cd browser-app
-    npm start
+The full plan is in [docs/vision.md](docs/vision.md).
 
-*or:* launch `Start Browser Backend` configuration from VS code.
+## Run from source
 
-Open http://localhost:3000 in the browser.
+There are no installers yet. You need [Node.js](https://nodejs.org/) 24 and the [Theia build prerequisites](https://github.com/eclipse-theia/theia/blob/master/doc/Developing.md#prerequisites). So far it has only been tested on macOS with Apple Silicon.
 
-## Running the Electron example
+```bash
+git clone https://github.com/ZoeyLabs/zoestudio.git
+cd zoestudio
+npm install
+npm run build:electron
+npm run start:electron
+```
 
-    npm run build:electron
-    npm run start:electron
+To run it in a browser at http://localhost:3000 instead:
 
-*or:*
+```bash
+npm run build:browser
+npm run start:browser
+```
 
-    npm run build:electron
-    cd electron-app
-    npm start
+Both apps share native modules, so rebuild when you switch between them.
 
-*or:* launch `Start Electron Backend` configuration from VS code.
+## Layout
 
+| Folder | Contents |
+|---|---|
+| `applications/electron` | The desktop app |
+| `applications/browser` | Browser version for development |
+| `packages/zoestudio-core` | Branding, themes and welcome screen |
+| `packages/hl7` | HL7 Workbench (empty for now) |
+| `docs` | Vision and architecture notes |
 
-## Developing with the browser example
+## Data
 
-Start watching all packages, including `browser-app`, of your application with
+Use synthetic healthcare data only. Never put real patient data, credentials or employer configurations in issues, pull requests or commits.
 
-    npm run watch:browser
+## License
 
-*or* watch only specific packages with
-
-    cd zoestudio-core
-    npm run watch
-
-and the browser example.
-
-    cd browser-app
-    npm run watch
-
-Run the example as [described above](#Running-the-browser-example)
-## Developing with the Electron example
-
-Start watching all packages, including `electron-app`, of your application with
-
-    npm run watch:electron
-
-*or* watch only specific packages with
-
-    cd zoestudio-core
-    npm run watch
-
-and the Electron example.
-
-    cd electron-app
-    npm run watch
-
-Run the example as [described above](#Running-the-Electron-example)
-
-## Publishing zoestudio-core
-
-Create a npm user and login to the npm registry, [more on npm publishing](https://docs.npmjs.com/getting-started/publishing-npm-packages).
-
-    npm login
-
-Publish packages with lerna to update versions properly across local packages, [more on publishing with lerna](https://github.com/lerna/lerna#publish).
-
-    npx lerna publish
+ZoeStudio's own code is licensed under [Apache 2.0](LICENSE). Eclipse Theia and other dependencies keep their own licenses.
