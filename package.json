@@ -13,6 +13,7 @@
     "postinstall": "theia check:theia-version",
     "start:browser": "npm --prefix applications/browser start",
     "start:electron": "npm --prefix applications/electron start",
+    "test": "lerna run test --stream",
     "watch:browser": "lerna run --parallel watch --ignore electron-app",
     "watch:electron": "lerna run --parallel watch --ignore browser-app"
   },

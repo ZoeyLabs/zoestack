@@ -1,0 +1,173 @@
+/* The selected part, in the editor */
+.monaco-editor .zoestack-hl7-selected {
+    border-radius: 2px;
+    background-color: var(--theia-editor-selectionBackground);
+}
+
+.monaco-editor .zoestack-hl7-selected-empty {
+    box-sizing: border-box;
+    border-left: 2px solid var(--theia-editorCursor-foreground);
+}
+
+/* The Message Tree view */
+.zoestack-hl7-tree {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 100px;
+    background-color: var(--theia-sideBar-background);
+}
+
+.zoestack-hl7-tree-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 12px;
+}
+
+.zoestack-hl7-tree-tools .theia-input {
+    flex: 1 1 180px;
+    min-width: 0;
+}
+
+.zoestack-hl7-tree-tools .theia-button {
+    margin: 0;
+    min-width: 0;
+    white-space: nowrap;
+}
+
+.zoestack-hl7-tree-note {
+    margin: 0;
+    padding: 8px 16px;
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestack-hl7-tree-rows {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden auto;
+    outline: none;
+}
+
+.zoestack-hl7-row {
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    padding-right: 12px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.zoestack-hl7-row:hover {
+    background-color: var(--theia-list-hoverBackground);
+}
+
+.zoestack-hl7-row.selected {
+    background-color: var(--theia-list-inactiveSelectionBackground);
+}
+
+.zoestack-hl7-tree-rows:focus-visible .zoestack-hl7-row.selected {
+    outline: 1px solid var(--theia-focusBorder);
+    outline-offset: -1px;
+    background-color: var(--theia-list-activeSelectionBackground);
+}
+
+.zoestack-hl7-toggle {
+    flex: none;
+    width: 20px;
+    text-align: center;
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestack-hl7-path {
+    flex: none;
+    margin-right: 12px;
+    font-family: var(--theia-code-font-family);
+    font-size: var(--theia-ui-font-size0);
+}
+
+.zoestack-hl7-row.segment .zoestack-hl7-path {
+    font-weight: bold;
+    color: var(--theia-hl7-segmentForeground);
+}
+
+.zoestack-hl7-row.message .zoestack-hl7-path {
+    font-family: inherit;
+    font-weight: bold;
+}
+
+.zoestack-hl7-name {
+    /* In a narrow view, the name gives up space before the value does. */
+    flex: 0 4 auto;
+    min-width: 3em;
+    max-width: 55%;
+    margin-right: 12px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestack-hl7-data-type {
+    margin-left: 8px;
+    font-family: var(--theia-code-font-family);
+    font-size: var(--theia-ui-font-size0);
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestack-hl7-value {
+    flex: 1 1 auto;
+    min-width: 4em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.zoestack-hl7-meaning {
+    margin-left: 8px;
+    color: var(--theia-textLink-foreground);
+}
+
+.zoestack-hl7-value.muted {
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestack-hl7-details {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    padding: 4px 16px 12px;
+    user-select: text;
+}
+
+.zoestack-hl7-details-path {
+    font-family: var(--theia-code-font-family);
+    font-size: var(--theia-ui-font-size1);
+    font-weight: bold;
+}
+
+.zoestack-hl7-details dl {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 4px 12px;
+    margin: 8px 0 0;
+}
+
+.zoestack-hl7-details dt {
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestack-hl7-details dd {
+    margin: 0;
+    font-family: var(--theia-code-font-family);
+    font-size: var(--theia-ui-font-size0);
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.zoestack-hl7-details dd.zoestack-hl7-text {
+    font-family: inherit;
+    font-size: inherit;
+}
+
+.zoestack-hl7-source {
+    color: var(--theia-descriptionForeground);
+}

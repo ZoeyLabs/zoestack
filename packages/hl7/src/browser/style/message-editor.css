@@ -1,0 +1,190 @@
+/* Toolbar and summary above the text */
+.zoestack-hl7-header {
+    min-height: 68px;
+    max-height: 68px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--theia-editorGroup-border);
+    background-color: var(--theia-sideBar-background);
+}
+
+.zoestack-hl7-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    height: 40px;
+    padding: 0 10px;
+}
+
+.zoestack-hl7-toolbar button {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 6px;
+    height: 26px;
+    padding: 0 10px;
+    border: none;
+    border-radius: 6px;
+    background: none;
+    color: var(--theia-foreground);
+    font: inherit;
+    cursor: pointer;
+}
+
+.zoestack-hl7-toolbar button:hover {
+    background-color: var(--theia-list-hoverBackground);
+}
+
+.zoestack-hl7-toolbar button:focus-visible {
+    outline: 1px solid var(--theia-focusBorder);
+    outline-offset: 1px;
+}
+
+.zoestack-hl7-toolbar button.primary {
+    margin-right: 4px;
+    background-color: var(--theia-button-background);
+    color: var(--theia-button-foreground);
+}
+
+.zoestack-hl7-toolbar button.primary:hover {
+    background-color: var(--theia-button-hoverBackground);
+}
+
+.zoestack-hl7-toolbar button[aria-disabled='true'] {
+    background: none;
+    color: var(--theia-descriptionForeground);
+    opacity: 0.6;
+    cursor: default;
+}
+
+.zoestack-hl7-toolbar button.toggle {
+    padding: 0 5px;
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestack-hl7-toolbar button.toggle[aria-pressed='true'] {
+    background-color: var(--theia-activityBar-activeBackground);
+    color: var(--theia-activityBar-foreground);
+}
+
+.zoestack-hl7-toolbar-space {
+    flex: 1;
+}
+
+.zoestack-hl7-summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 24px;
+    padding: 0 14px 3px;
+    overflow: hidden;
+    color: var(--theia-descriptionForeground);
+    font-size: var(--theia-ui-font-size0);
+    white-space: nowrap;
+}
+
+.zoestack-hl7-summary-item strong {
+    margin-left: 5px;
+    color: var(--theia-foreground);
+    font-weight: 600;
+}
+
+.zoestack-hl7-status {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 4px;
+    border-radius: 4px;
+}
+
+.zoestack-hl7-status .codicon {
+    font-size: 13px;
+}
+
+.zoestack-hl7-status.no-header {
+    color: var(--theia-editorWarning-foreground);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .zoestack-hl7-status.just-parsed {
+        animation: zoestack-hl7-just-parsed 0.8s ease-out;
+    }
+}
+
+@keyframes zoestack-hl7-just-parsed {
+    from {
+        background-color: var(--theia-button-background);
+        color: var(--theia-button-foreground);
+    }
+}
+
+/* Field Inspector */
+.zoestack-hl7-inspector {
+    display: flex;
+    flex-direction: column;
+    min-height: 90px;
+    overflow: hidden;
+    border-top: 1px solid var(--theia-sideBar-border, var(--theia-sideBarSectionHeader-border));
+    background-color: var(--theia-sideBar-background);
+}
+
+.zoestack-hl7-pane-title {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: space-between;
+    height: 30px;
+    padding: 0 10px 0 16px;
+    color: var(--theia-sideBarTitle-foreground);
+    font-size: var(--theia-ui-font-size0);
+    font-weight: 600;
+}
+
+.zoestack-hl7-pane-title button {
+    padding: 3px;
+    border: none;
+    border-radius: 4px;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.zoestack-hl7-pane-title button:hover {
+    background-color: var(--theia-list-hoverBackground);
+}
+
+.zoestack-hl7-details h4 {
+    margin: 14px 0 4px;
+    color: var(--theia-descriptionForeground);
+    font-size: inherit;
+    font-weight: 600;
+}
+
+.zoestack-hl7-parts {
+    margin: 0 -16px;
+    padding: 0;
+    list-style: none;
+}
+
+.zoestack-hl7-parts button {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 24px;
+    padding: 0 16px;
+    border: none;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.zoestack-hl7-parts button:hover {
+    background-color: var(--theia-list-hoverBackground);
+}
+
+:is(.zoestack-hl7-parts, .zoestack-hl7-pane-title) button:focus-visible {
+    outline: 1px solid var(--theia-focusBorder);
+    outline-offset: -1px;
+}
