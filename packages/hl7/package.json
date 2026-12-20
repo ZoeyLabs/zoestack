@@ -1,0 +1,30 @@
+{
+  "name": "zoestudio-hl7",
+  "keywords": [
+    "theia-extension"
+  ],
+  "version": "0.0.0",
+  "type": "module",
+  "files": [
+    "lib",
+    "src"
+  ],
+  "dependencies": {
+    "@theia/core": "1.77.1"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.0",
+    "typescript": "~5.4.5"
+  },
+  "scripts": {
+    "prepare": "npm run clean && npm run build",
+    "clean": "rimraf lib",
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "theiaExtensions": [
+    {
+      "frontend": "lib/browser/hl7-frontend-module"
+    }
+  ]
+}
