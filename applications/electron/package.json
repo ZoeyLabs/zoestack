@@ -34,13 +34,14 @@
     "frontend": {
       "config": {
         "applicationName": "ZoeStudio",
-        "defaultTheme": "dark",
+        "defaultTheme": "zoestudio-dark",
         "preferences": {
           "window.title": "${dirty} ${activeEditorShort}${separator}${rootName}${separator}${appName}"
         },
         "electron": {
           "windowOptions": {
-            "darkTheme": true
+            "backgroundColor": "#090B24",
+            "icon": "resources/icon.png"
           }
         }
       }

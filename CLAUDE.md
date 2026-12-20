@@ -18,8 +18,8 @@ Jesus is an implementation engineer (HL7, DICOM, Mirth Connect, PACS, networking
 
 Milestone 1 (Foundation) is in progress.
 
-- Done: stock Theia app runs in the browser and in Electron; repo restructured into `applications/` and `packages/`; ZoeStudio name, window title, About dialog and default dark theme.
-- Next: app icon, custom welcome screen, empty `packages/hl7` skeleton.
+- Done: stock Theia app runs in the browser and in Electron; repo restructured into `applications/` and `packages/`; ZoeStudio name, window title, About dialog, ZoeStudio Dark and Light themes, welcome screen and app icon.
+- Next: empty `packages/hl7` skeleton.
 - Done when: a desktop app named ZoeStudio launches with our name, theme and welcome screen, and the code is on GitHub.
 
 Update this section when a milestone step is finished.

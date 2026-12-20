@@ -1,0 +1,202 @@
+.zoestudio-welcome {
+    position: relative;
+}
+
+.zoestudio-welcome.lm-Widget:focus {
+    outline: none;
+}
+
+body:is(.theia-dark, .theia-light) .zoestudio-welcome::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 340px;
+    pointer-events: none;
+    background:
+        radial-gradient(60% 100% at 85% 0, #00E5F5, transparent 70%),
+        radial-gradient(60% 100% at 10% 0, #9333EA, transparent 70%);
+}
+
+.theia-dark .zoestudio-welcome::before {
+    opacity: 0.2;
+}
+
+.theia-light .zoestudio-welcome::before {
+    opacity: 0.09;
+}
+
+.zoestudio-welcome-content {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 44px 32px 24px;
+    color: var(--theia-foreground);
+}
+
+.zoestudio-welcome header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.zoestudio-welcome header img {
+    width: 76px;
+    height: 76px;
+}
+
+.zoestudio-welcome h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+.zoestudio-welcome h2 {
+    margin: 0 0 10px;
+    color: var(--theia-descriptionForeground);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.zoestudio-welcome h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.zoestudio-welcome p {
+    margin: 4px 0 0;
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestudio-welcome header p {
+    font-size: 14px;
+}
+
+.zoestudio-welcome section {
+    margin-top: 34px;
+}
+
+.zoestudio-welcome ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.zoestudio-welcome button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    border-radius: 8px;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.zoestudio-welcome button:focus-visible {
+    outline: 2px solid var(--theia-focusBorder);
+    outline-offset: 2px;
+}
+
+.zoestudio-welcome-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.zoestudio-welcome-actions button {
+    padding: 9px 16px;
+    border: 1px solid var(--theia-editorWidget-border);
+    background: var(--theia-editorWidget-background);
+}
+
+.zoestudio-welcome-actions button:hover,
+.zoestudio-welcome-recent button:hover {
+    background: var(--theia-list-hoverBackground);
+}
+
+.zoestudio-welcome-actions button:first-child {
+    border-color: var(--theia-button-background);
+    background: var(--theia-button-background);
+    color: var(--theia-button-foreground);
+    font-weight: 600;
+}
+
+.zoestudio-welcome-actions button:first-child:hover {
+    background: var(--theia-button-hoverBackground);
+}
+
+.zoestudio-welcome-recent button {
+    width: 100%;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+.zoestudio-welcome-recent .codicon,
+.zoestudio-welcome-path {
+    color: var(--theia-descriptionForeground);
+}
+
+.zoestudio-welcome-name {
+    flex-shrink: 0;
+    max-width: 60%;
+    color: var(--theia-textLink-foreground);
+}
+
+.zoestudio-welcome-name,
+.zoestudio-welcome-path {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.zoestudio-welcome-modules {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 12px;
+}
+
+.zoestudio-welcome-modules li {
+    display: flex;
+    gap: 14px;
+    padding: 16px;
+    border: 1px solid var(--theia-editorWidget-border);
+    border-radius: 12px;
+    background: var(--theia-editorWidget-background);
+}
+
+.zoestudio-module-hl7 { --zoestudio-module-color: #00E5F5; }
+.zoestudio-module-fhir { --zoestudio-module-color: #4DA6FF; }
+.zoestudio-module-simulation { --zoestudio-module-color: #8F89FF; }
+.zoestudio-module-gateway { --zoestudio-module-color: #D07BF7; }
+
+.zoestudio-welcome-chip.codicon {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--zoestudio-module-color) 16%, transparent);
+    color: var(--zoestudio-module-color);
+    font-size: 18px;
+}
+
+/* The bright accents are too pale on white, so darken them. */
+.theia-light .zoestudio-welcome-chip.codicon {
+    color: color-mix(in srgb, var(--zoestudio-module-color) 60%, #090B24);
+}
+
+.zoestudio-welcome-badge {
+    margin-left: 8px;
+    padding: 2px 7px;
+    border: 1px solid var(--theia-editorWidget-border);
+    border-radius: 9px;
+    color: var(--theia-descriptionForeground);
+    font-size: 10px;
+    font-weight: 500;
+}

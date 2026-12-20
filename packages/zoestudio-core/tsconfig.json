@@ -16,6 +16,7 @@
         "moduleResolution": "nodenext",
         "esModuleInterop": true,
         "target": "ES2017",
+        "jsx": "react",
         "lib": [
             "ES2017",
             "dom"

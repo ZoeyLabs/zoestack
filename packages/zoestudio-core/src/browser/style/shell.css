@@ -1,0 +1,46 @@
+/*
+ * Small shape changes on top of Theia's shell. Colors belong in the themes, not here.
+ * These selectors depend on Theia's markup, so re-check them when upgrading Theia.
+ */
+
+/* Brand gradient above the active tab. High contrast themes keep Theia's own marker. */
+body:is(.theia-dark, .theia-light) #theia-main-content-panel .lm-TabBar .lm-TabBar-tab.lm-mod-current {
+    background:
+        linear-gradient(90deg, #00E5F5, #635BFF, #C33FF2) top / 100% 2px no-repeat border-box,
+        var(--theia-tab-activeBackground);
+}
+
+/* Rounded highlight behind the active or hovered side bar icon, instead of a full-width block. */
+body:is(.theia-dark, .theia-light) .lm-TabBar.theia-app-sides .lm-TabBar-tab {
+    isolation: isolate;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+body:is(.theia-dark, .theia-light) .lm-TabBar.theia-app-sides .lm-TabBar-tab:is(.lm-mod-current, :hover)::before {
+    content: "";
+    position: absolute;
+    inset: 3px 5px;
+    z-index: -1;
+    border-radius: 8px;
+    background-color: var(--theia-activityBar-activeBackground);
+}
+
+.lm-Menu {
+    border-radius: 8px;
+}
+
+.lm-Widget.dialogOverlay .dialogBlock {
+    border-color: var(--theia-widget-border, var(--theia-editorWidget-border));
+    border-radius: 12px;
+}
+
+.quick-input-widget {
+    border-radius: 10px !important; /* Monaco sets this inline. */
+}
+
+.theia-button,
+.theia-select,
+.theia-input {
+    border-radius: 6px;
+}

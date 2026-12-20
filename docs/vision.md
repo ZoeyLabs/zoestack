@@ -74,7 +74,7 @@ The interface should include:
 - Consistent typography, spacing, iconography and visual hierarchy.
 - Minimal decorative elements and restrained accent colors.
 
-The preferred dark theme uses charcoal backgrounds, subtle borders, neutral gray text and a restrained blue accent. Green, amber and red should primarily communicate meaningful operational states.
+The default dark theme uses navy backgrounds (`#090B24`), subtle borders, off-white text (`#F5F7FF`) and a restrained violet accent (`#635BFF`). The brand gradient (cyan `#00E5F5`, blue `#168BFF`, violet, purple `#9333EA`, magenta `#C33FF2`) is reserved for the icon and small highlights. Green, amber and red should primarily communicate meaningful operational states.
 
 ### Conceptual Layout
 
