@@ -1,0 +1,2 @@
+# HL7 files must keep their original line endings.
+*.hl7 -text

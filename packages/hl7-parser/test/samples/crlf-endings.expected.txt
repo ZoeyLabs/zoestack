@@ -1,0 +1,21 @@
+MSH  line 1, message 1
+  MSH-1.1.1  4-5  "|"
+  MSH-2.1.1  5-9  "^~\\&"
+  MSH-3.1.1  10-13  "LAB"
+  MSH-4.1.1  14-26  "ZOE HOSPITAL"
+  MSH-5.1.1  27-30  "EHR"
+  MSH-6.1.1  31-41  "ZOE CLINIC"
+  MSH-7.1.1  42-56  "20260115083000"
+  MSH-8  57-57  (empty)
+  MSH-9.1.1  58-61  "ADT"
+  MSH-9.2.1  62-65  "A01"
+  MSH-10.1.1  66-74  "MSG00010"
+  MSH-11.1.1  75-76  "P"
+  MSH-12.1.1  77-82  "2.5.1"
+PID  line 2, message 1
+  PID-1.1.1  5-6  "1"
+  PID-2  7-7  (empty)
+  PID-3.1.1  8-14  "100012"
+  PID-4  15-15  (empty)
+  PID-5.1.1  16-22  "TESTER"
+  PID-5.2.1  23-26  "FAY"

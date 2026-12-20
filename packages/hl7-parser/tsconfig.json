@@ -1,0 +1,16 @@
+{
+    "extends": "../../tsconfig.base.json",
+    "compilerOptions": {
+        "rootDir": "src",
+        "outDir": "lib",
+        // Glion's type files use imports without extensions, which "nodenext" silently ignores.
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        // No Node or DOM types: this package must run anywhere.
+        "lib": ["ES2022"],
+        "types": []
+    },
+    "include": [
+        "src"
+    ]
+}

@@ -1,0 +1,5 @@
+This is not an HL7 message.  line 1, message 1
+{"json": true}  line 2, message 1
+(no name)  line 3, message 1
+  -1  2-2  (empty)
+  -2  3-3  (empty)

@@ -1,0 +1,65 @@
+MSH  line 1, message 1
+  MSH-1.1.1  4-5  "|"
+  MSH-2.1.1  5-9  "^~\\&"
+  MSH-3.1.1  10-13  "LAB"
+  MSH-4.1.1  14-26  "ZOE HOSPITAL"
+  MSH-5.1.1  27-30  "EHR"
+  MSH-6.1.1  31-41  "ZOE CLINIC"
+  MSH-7.1.1  42-56  "20260115083000"
+  MSH-8  57-57  (empty)
+  MSH-9.1.1  58-61  "ORU"
+  MSH-9.2.1  62-65  "R01"
+  MSH-9.3.1  66-73  "ORU_R01"
+  MSH-10.1.1  74-82  "MSG00002"
+  MSH-11.1.1  83-84  "P"
+  MSH-12.1.1  85-90  "2.5.1"
+PID  line 2, message 1
+  PID-1.1.1  5-6  "1"
+  PID-2  7-7  (empty)
+  PID-3.1.1  8-14  "100002"
+  PID-3.2  15-15  (empty)
+  PID-3.3  16-16  (empty)
+  PID-3.4.1  17-20  "ZOE"
+  PID-3.5.1  21-23  "MR"
+  PID-4  24-24  (empty)
+  PID-5.1.1  25-31  "TESTER"
+  PID-5.2.1  32-35  "BOB"
+OBR  line 3, message 1
+  OBR-1.1.1  5-6  "1"
+  OBR-2  7-7  (empty)
+  OBR-3.1.1  8-12  "A100"
+  OBR-4.1.1  13-16  "CBC"
+  OBR-4.2.1  17-37  "Complete blood count"
+  OBR-4.3.1  38-39  "L"
+OBX  line 4, message 1
+  OBX-1.1.1  5-6  "1"
+  OBX-2.1.1  7-9  "NM"
+  OBX-3.1.1  10-13  "WBC"
+  OBX-3.2.1  14-25  "White cells"
+  OBX-3.3.1  26-27  "L"
+  OBX-4  28-28  (empty)
+  OBX-5.1.1  29-32  "7.2"
+  OBX-6.1.1  33-40  "10*3/uL"
+  OBX-7.1.1  41-49  "4.0-11.0"
+  OBX-8.1.1  50-51  "N"
+  OBX-9  52-52  (empty)
+  OBX-10  53-53  (empty)
+  OBX-11.1.1  54-55  "F"
+OBX  line 5, message 1
+  OBX[2]-1.1.1  5-6  "2"
+  OBX[2]-2.1.1  7-9  "NM"
+  OBX[2]-3.1.1  10-13  "HGB"
+  OBX[2]-3.2.1  14-24  "Hemoglobin"
+  OBX[2]-3.3.1  25-26  "L"
+  OBX[2]-4  27-27  (empty)
+  OBX[2]-5.1.1  28-32  "14.1"
+  OBX[2]-6.1.1  33-37  "g/dL"
+  OBX[2]-7.1.1  38-47  "12.0-16.0"
+  OBX[2]-8.1.1  48-49  "N"
+  OBX[2]-9  50-50  (empty)
+  OBX[2]-10  51-51  (empty)
+  OBX[2]-11.1.1  52-53  "F"
+NTE  line 6, message 1
+  NTE-1.1.1  5-6  "1"
+  NTE-2  7-7  (empty)
+  NTE-3.1.1  8-24  "Synthetic result"
