@@ -1,12 +1,7 @@
-/**
- * Generated using theia-extension-generator
- */
-import { ZoestudioCoreCommandContribution, ZoestudioCoreMenuContribution } from './zoestudio-core-contribution';
-import { CommandContribution, MenuContribution } from '@theia/core/lib/common';
+import { AboutDialog } from '@theia/core/lib/browser/about-dialog';
 import { ContainerModule } from '@theia/core/shared/inversify';
+import { ZoeStudioAboutDialog } from './zoestudio-about-dialog.js';
 
-export default new ContainerModule(bind => {
-    // add your contribution bindings here
-    bind(CommandContribution).to(ZoestudioCoreCommandContribution);
-    bind(MenuContribution).to(ZoestudioCoreMenuContribution);
+export default new ContainerModule((bind, unbind, isBound, rebind) => {
+    rebind(AboutDialog).to(ZoeStudioAboutDialog).inSingletonScope();
 });

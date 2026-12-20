@@ -26,6 +26,20 @@
     "watch": "npm run rebuild && theia build --watch --mode development"
   },
   "theia": {
-    "target": "browser"
+    "target": "browser",
+    "frontend": {
+      "config": {
+        "applicationName": "ZoeStudio",
+        "defaultTheme": "dark",
+        "preferences": {
+          "window.title": "${dirty} ${activeEditorShort}${separator}${rootName}${separator}${appName}"
+        }
+      }
+    },
+    "backend": {
+      "config": {
+        "configurationFolder": ".zoestudio"
+      }
+    }
   }
 }

@@ -1,7 +1,5 @@
-# Hello World Example
+# zoestudio-core
 
-The example extension demonstrates how to register a command in Theia saying "Hello world" using the message service.
+The Theia extension that turns the stock Theia app into ZoeStudio. It currently provides the custom About dialog.
 
-## How to use the Hello World example
-
-In the running application, trigger the command "Say hello" via the command palette (F1 => "Say Hello"). A message dialog will pop up saying "Hello World".
+The app name, window title and default theme are configuration, set in the `theia` section of `applications/browser/package.json` and `applications/electron/package.json`. Keep the two in sync.

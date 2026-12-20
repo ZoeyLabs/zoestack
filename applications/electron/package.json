@@ -1,6 +1,7 @@
 {
   "private": true,
   "name": "electron-app",
+  "productName": "ZoeStudio",
   "version": "0.0.0",
   "main": "lib/backend/electron-main.js",
   "dependencies": {
@@ -29,6 +30,25 @@
     "watch": "npm run rebuild && theia build --watch --mode development"
   },
   "theia": {
-    "target": "electron"
+    "target": "electron",
+    "frontend": {
+      "config": {
+        "applicationName": "ZoeStudio",
+        "defaultTheme": "dark",
+        "preferences": {
+          "window.title": "${dirty} ${activeEditorShort}${separator}${rootName}${separator}${appName}"
+        },
+        "electron": {
+          "windowOptions": {
+            "darkTheme": true
+          }
+        }
+      }
+    },
+    "backend": {
+      "config": {
+        "configurationFolder": ".zoestudio"
+      }
+    }
   }
 }
