@@ -66,6 +66,8 @@ After a change, build and run the app to confirm it works before calling it done
 
 - npm blocks install scripts by default. Approve a package's scripts by name (`npm install-scripts approve <pkg>`) only after explaining why it needs them. Never enable scripts globally.
 - Prefer mature, maintained libraries. Check the license is compatible with Apache 2.0 before adding one.
+- Never copy source files or snippets from Eclipse Theia (EPL-2.0) into our code; extend through its APIs. Check the license of any code copied from elsewhere.
+- Optional services with copyleft licenses (e.g. Orthanc, GPLv3) run only as separate processes or containers; never bundle or link them.
 
 ## Data
 
